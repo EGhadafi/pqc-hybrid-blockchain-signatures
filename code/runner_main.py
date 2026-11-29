@@ -276,6 +276,7 @@ def run_experiment(mode, n_txs, block_size, verify_mode="scheme", out_dir=None):
         "sig_bytes": {r[6]: r[9]  for r in raw_sig_results},
         "pk_bytes":  {r[6]: r[10] for r in raw_sig_results},
         "tx_bytes":  per_tx_rows[0]["tx_json_bytes"],
+        "mean_tx_json_bytes": sum(row["tx_json_bytes"] for row in per_tx_rows) / n_txs,
         "runtime_versions": {
             "python": platform.python_version(),
             "liboqs": oqs.oqs_version(),

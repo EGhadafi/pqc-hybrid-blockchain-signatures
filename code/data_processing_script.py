@@ -46,6 +46,9 @@ for signature_name in os.listdir(base_folder):
                 # Each raw public-key byte is represented by two hex characters in JSON.
                 row["tx_bytes_adjusted"] = row["tx_bytes"] - (2 * pk_total_per_tx)
 
+            if "mean_tx_json_bytes" in row.columns:
+                row["mean_tx_json_bytes_adjusted"] = row["mean_tx_json_bytes"] - (2 * pk_total_per_tx)
+
             # Adjusted ledger size, excluding hex-encoded public-key values per transaction
             # (JSON field names and punctuation are retained)
             if "chain_size_bytes_json" in row.columns and "n_txs" in row.columns:
@@ -82,6 +85,8 @@ for signature_name in os.listdir(base_folder):
             "rss_delta_bytes",
             "tx_bytes",
             "tx_bytes_adjusted",
+            "mean_tx_json_bytes",
+            "mean_tx_json_bytes_adjusted",
             "chain_size_bytes_json",
             "chain_size_bytes_json_adjusted",
             "pk_total_per_tx",
