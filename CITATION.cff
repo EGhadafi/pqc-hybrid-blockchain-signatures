@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and Data for Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth"
+authors:
+  - family-names: Mikhaiel
+    given-names: Anthony
+    orcid: "https://orcid.org/0009-0007-5078-9301"
+  - family-names: Ghadafi
+    given-names: Essam
+    orcid: "https://orcid.org/0000-0003-4897-0180"
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/EGhadafi/pqc-hybrid-blockchain-signatures"
